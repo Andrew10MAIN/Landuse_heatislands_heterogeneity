@@ -16,3 +16,5 @@ pyarrow
 quackosm
 statsmodels
 contextily
+scipy
+diff-diff>=4.1
